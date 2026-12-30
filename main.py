@@ -487,7 +487,7 @@ def render_sidebar(conn):
                 else:
                     st.warning("Введи имя")
         else:
-            st.success(f"Ты вошёл как: {st.session_state.username}")
+            st.success(f"🧠 Качает инглиш: {st.session_state.username}")
             if st.button("Выйти"):
                 st.session_state.user_id = None
                 st.session_state.username = None
